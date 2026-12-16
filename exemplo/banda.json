@@ -1,0 +1,137 @@
+{
+  "grupo": "Coral & Banda da Praça (fictício)",
+  "musicos": [
+    {
+      "nome": "Ana (fictícia)",
+      "naipe": "vozes-agudas",
+      "instrumento": "soprano",
+      "presencas": 10,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Bia (fictícia)",
+      "naipe": "vozes-agudas",
+      "instrumento": "soprano",
+      "presencas": 9,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Clara (fictícia)",
+      "naipe": "vozes-agudas",
+      "instrumento": "contralto",
+      "presencas": 8,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Davi (fictício)",
+      "naipe": "vozes-graves",
+      "instrumento": "tenor",
+      "presencas": 9,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Enzo (fictício)",
+      "naipe": "vozes-graves",
+      "instrumento": "baixo",
+      "presencas": 7,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Fafa (fictício)",
+      "naipe": "cordas",
+      "instrumento": "violão",
+      "presencas": 10,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Gabi (fictícia)",
+      "naipe": "cordas",
+      "instrumento": "violino",
+      "presencas": 8,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Heitor (fictício)",
+      "naipe": "cordas",
+      "instrumento": "violoncelo",
+      "presencas": 6,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Iris (fictícia)",
+      "naipe": "sopros",
+      "instrumento": "flauta",
+      "presencas": 9,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "João (fictício)",
+      "naipe": "sopros",
+      "instrumento": "clarinete",
+      "presencas": 4,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Kika (fictícia)",
+      "naipe": "percussao",
+      "instrumento": "cajón",
+      "presencas": 10,
+      "total_ensaios": 10
+    },
+    {
+      "nome": "Léo (fictício)",
+      "naipe": "percussao",
+      "instrumento": "pandeiro",
+      "presencas": 8,
+      "total_ensaios": 10
+    }
+  ],
+  "repertorio": [
+    {
+      "titulo": "Canção da Praça (fictícia)",
+      "dificuldade": 2,
+      "naipes_necessarios": [
+        "vozes-agudas",
+        "vozes-graves",
+        "cordas"
+      ]
+    },
+    {
+      "titulo": "Suíte do Rio (fictícia)",
+      "dificuldade": 4,
+      "naipes_necessarios": [
+        "cordas",
+        "sopros",
+        "percussao"
+      ]
+    },
+    {
+      "titulo": "Festa na Vila (fictícia)",
+      "dificuldade": 3,
+      "naipes_necessarios": [
+        "vozes-agudas",
+        "percussao"
+      ]
+    }
+  ],
+  "ensaios": [
+    {
+      "data": "2026-12-19",
+      "hora": "19:00",
+      "local": "Salão da praça (fictício)",
+      "foco": "Suíte do Rio, naipe de sopros"
+    },
+    {
+      "data": "2026-12-17",
+      "hora": "19:00",
+      "local": "Salão da praça (fictício)",
+      "foco": "Canção da Praça, vozes"
+    },
+    {
+      "data": "2026-12-21",
+      "hora": "16:00",
+      "local": "Coreto (fictício)",
+      "foco": "ensaio geral aberto"
+    }
+  ]
+}
